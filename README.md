@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mizanurrahman-dev.lovable.app/">
+  <a href="index.html">
     <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-14BBA6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:mizanshaheb644@gmail.com">
