@@ -1,131 +1,210 @@
-<h1 align="center">Hi 👋, I'm Mizanur Rahman</h1><h3 align="center">Flutter Developer | Mobile Application Developer</h3><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=20D5D0&center=true&vCenter=true&width=620&lines=Building+Cross-Platform+Mobile+Apps;Flutter+%26+Dart+Developer;Clean+Architecture+%7C+BLoC+%7C+MVVM;Turning+Ideas+into+Reliable+Applications" alt="Typing SVG" />
-</p><p align="center">
-  <a href="https://github.com/mizan77mr">
-    <img src="https://komarev.com/ghpvc/?username=mizan77mr&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092854,50:123B70,100:1976D2&height=190&section=header&text=MIZANUR%20RAHMAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer&descSize=19&descAlignY=58&animation=fadeIn" width="100%" />
+
+  <h3>Flutter Developer | Mobile Application Development</h3>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=1976D2&center=true&vCenter=true&width=550&lines=Building+Cross-Platform+Mobile+Apps;Flutter+%26+Dart+Developer;Clean+Architecture+%7C+MVVM;Always+Learning+and+Improving" alt="Typing SVG" />
+
+  <br/>
+
+  <img src="https://komarev.com/ghpvc/?username=mizanurrahmandev&label=PROFILE%20VIEWS&color=123B70&style=for-the-badge" alt="Profile Views" />
+
+  <a href="https://github.com/mizanurrahmandev?tab=followers">
+    <img src="https://img.shields.io/github/followers/mizanurrahmandev?label=Followers&style=for-the-badge&color=1976D2" alt="GitHub Followers"/>
   </a>
-  <a href="https://github.com/mizan77mr?tab=followers">
-    <img src="https://img.shields.io/github/followers/mizan77mr?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
-  </a>
-</p><!-- Main portfolio button: clicking this opens the live portfolio website -->
-<p align="center">
-  <a href="https://mizanurrahman-dev.lovable.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-Visit%20My%20Website-12CFC7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio Website" />
-  </a>
-  <a href="mailto:mizanshaheb644@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/8801308566305">
-    <img src="https://img.shields.io/badge/WHATSAPP-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>👨‍💻 About Me
-I'm a Flutter Developer with hands-on experience in developing cross-platform mobile applications using Flutter and Dart. I enjoy building responsive user interfaces, implementing state management, integrating APIs, and working with Firebase and local databases.
-- 📱 Focused on Flutter & Dart mobile application development.
-- 💼 Flutter Development Intern at Codeware Ltd.
-- 🎓 Diploma in Computer Technology at Naogaon Polytechnic Institute.
-- 🏗️ Familiar with BLoC, Provider, GetX, Clean Architecture, and MVVM.
-- 🔥 Experienced with Firebase services, RESTful APIs, and local storage.
-- 💡 Interested in maintainable code, software architecture, and problem-solving.
-- 📍 Bangladesh.
-<p align="left">
-  🌐 Explore my work: <a href="https://mizanurrahman-dev.lovable.app/"><strong>Portfolio Website</strong></a>
-</p>💼 Professional Experience
-🚀 Flutter Development Intern — Codeware Ltd.
-September 2026 – December 2026
+
+</div>
+
+---
+
+## 👨‍💻 Professional Summary
+
+Flutter Developer with hands-on experience in developing cross-platform mobile applications using **Flutter and Dart**. Skilled in building responsive user interfaces, implementing state management solutions, integrating RESTful APIs, and working with Firebase and local databases.
+
+Familiar with **Clean Architecture, MVVM, and scalable application development practices**. Passionate about writing maintainable code, solving technical challenges, and delivering reliable mobile application experiences.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,java" />
+</p>
+
+### Frameworks & State Management
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter" />
+  <img src="https://img.shields.io/badge/BLoC-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Provider-1976D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GetX-14BBA6?style=for-the-badge" />
+</p>
+
+### Architecture
+<p>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MVVM-1976D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MVC-14BBA6?style=for-the-badge" />
+</p>
+
+### Backend & API Integration
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase" />
+  <img src="https://img.shields.io/badge/RESTful%20APIs-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud%20Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Firebase%20Authentication-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+</p>
+
+### Third-Party Integrations
+<p>
+  <img src="https://img.shields.io/badge/SSLCommerz-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google%20Maps%20API-1976D2?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Push%20Notifications-14BBA6?style=for-the-badge" />
+</p>
+
+### Local Storage & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite" />
+  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SharedPreferences-123B70?style=for-the-badge" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,vscode,postman,git,github" />
+</p>
+
+### Core Competencies
+<p>
+  <img src="https://img.shields.io/badge/Responsive%20UI%20Development-123B70?style=flat-square" />
+  <img src="https://img.shields.io/badge/OOP-1976D2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Debugging-14BBA6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Performance%20Optimization-123B70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reusable%20Components-1976D2?style=flat-square" />
+</p>
+
+---
+
+## 💼 Professional Experience
+
+### Flutter Development Intern
+**Codeware Ltd.**  
+`September 2026 – December 2026`
+
 - Developed cross-platform mobile application components using Flutter and Dart.
 - Implemented responsive user interfaces and reusable UI components.
 - Practiced state management techniques and application architecture principles.
 - Performed debugging and troubleshooting to improve application stability and code quality.
-- Collaborated with the development team and gained exposure to professional development workflows.
-🎓 App Development Trainee — Ostad Platform
-Remote | September 2024 – August 2025
+- Collaborated with the development team and gained practical exposure to professional software development workflows.
+
+### App Development Trainee
+**Ostad Platform | Remote**  
+`September 2024 – August 2025`
+
 - Completed a project-based app development training program focused on Flutter and Dart.
-- Applied Clean Architecture and SOLID principles in mobile application projects.
+- Applied Clean Architecture and SOLID principles while developing mobile application projects.
 - Practiced API integration, state management, and modular application development.
-- Strengthened problem-solving skills through practical assignments and projects.
-🛠️ Tech Stack & Technologies
-📱 Mobile Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter and Dart" />
-</p>💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dart,java&theme=dark" alt="Dart and Java" />
-</p>🔥 Backend, APIs & Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase,sqlite&theme=dark" alt="Firebase and SQLite" />
-  <img src="https://img.shields.io/badge/RESTful%20APIs-009688?style=for-the-badge" alt="RESTful APIs" />
-  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" alt="Hive" />
-  <img src="https://img.shields.io/badge/SharedPreferences-0175C2?style=for-the-badge" alt="SharedPreferences" />
-</p>⚙️ Development Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&theme=dark" alt="Development tools" />
-</p>🧩 State Management & Architecture
-<p align="left">
-  <img src="https://img.shields.io/badge/BLoC-0052CC?style=for-the-badge&logo=flutter&logoColor=white" alt="BLoC" />
-  <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=flutter&logoColor=white" alt="Provider" />
-  <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white" alt="GetX" />
-  <img src="https://img.shields.io/badge/Clean%20Architecture-0D9488?style=for-the-badge" alt="Clean Architecture" />
-  <img src="https://img.shields.io/badge/MVVM-2563EB?style=for-the-badge" alt="MVVM" />
-  <img src="https://img.shields.io/badge/MVC-7C3AED?style=for-the-badge" alt="MVC" />
-</p>🚀 Featured Projects
-01. 🚌 JatraNova — Bus Ticket Booking Application
-A passenger-focused bus ticket booking application built with Flutter and Dart.
-- Feature-first Clean Architecture with BLoC state management.
-- SQLite local database management.
-- Dynamic JSON-driven bus seat layouts and booking workflows.
-- Passenger management, seat selection, demo payments, and e-ticket generation.
-Technologies: Flutter · Dart · BLoC · Clean Architecture · GoRouter · GetIt · SQLite
-02. 🤝 ProLink — Professional Networking App
-A professional networking application built with Flutter and Firebase.
-- User authentication and profile management.
-- Posts, networking, job listings, and messaging features.
-- Firebase Authentication, Cloud Firestore, and Firebase Storage.
-- GetX state management and MVVM architecture.
-Technologies: Flutter · Dart · Firebase · GetX · MVVM
-03. 🛒 E-Commerce Platform
-A mobile e-commerce application with product management and payment integration.
-- Dynamic product management modules.
-- RESTful API integration and user authentication.
-- SSLCommerz payment gateway integration.
-- Responsive cross-platform user interface.
-Technologies: Flutter · Dart · SSLCommerz · RESTful APIs
-04. 📋 Task Management System
-A productivity application for organizing tasks and tracking their progress.
-- Task lifecycle tracking: New, In Progress, Completed, and Canceled.
-- RESTful API integration.
-- Dynamic UI state updates and efficient API handling.
-Technologies: Flutter · Dart · RESTful APIs
-📊 GitHub Analytics
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mizan77mr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizan77mr&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p><p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=mizan77mr&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>🎓 Education
-Diploma in Computer Technology
-Naogaon Polytechnic Institute
-2022 – Present
-🤝 Let's Connect
-<p align="center">
-  <a href="https://mizanurrahman-dev.lovable.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-12CFC7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
-  </a>
-  <a href="https://github.com/mizan77mr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/mizanurrahman-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+- Strengthened problem-solving skills through practical assignments and project development.
+
+---
+
+## 🚀 Technical Projects
+
+### 1. JatraNova – Bus Ticket Booking Application
+
+**Technologies:** Flutter, Dart, BLoC, Clean Architecture, GoRouter, GetIt, SQLite.
+
+- Developing a passenger-focused bus ticket booking application using Flutter and Dart.
+- Implemented feature-first Clean Architecture with BLoC state management.
+- Designed local database management using SQLite (Sqflite).
+- Developed dynamic JSON-driven bus seat layouts and booking workflows.
+- Implemented passenger management, seat selection, demo payments, and e-ticket generation.
+
+### 2. ProLink – Professional Networking App
+
+**Technologies:** Flutter, Dart, Firebase, GetX, MVVM.
+
+- Developed a professional networking application using Flutter and Firebase with a scalable MVVM architecture.
+- Implemented user authentication, profile management, posts, networking, job listings, and messaging features.
+- Integrated Firebase Authentication, Cloud Firestore, and Firebase Storage for backend services and data management.
+- Used GetX for state management and navigation, focusing on reusable components, responsive UI, and maintainable code.
+
+### 3. E-Commerce Platform
+
+**Technologies:** Flutter, Dart, SSLCommerz, RESTful APIs.
+
+- Developed a feature-rich e-commerce application focusing on scalable architecture and secure payment integration.
+- Engineered dynamic product management modules and optimized state handling for real-time user interactions.
+- Implemented secure payment gateway integration (SSLCommerz) and user authentication to ensure data integrity.
+- Focused on high-fidelity UI rendering and cross-platform responsiveness for an enhanced user experience.
+
+### 4. Task Management System
+
+**Technologies:** Flutter, Dart, RESTful APIs.
+
+- Built a comprehensive productivity tool with real-time data synchronization via RESTful API services.
+- Designed an intuitive task lifecycle tracking system (New, In Progress, Completed, Canceled) to enhance user productivity.
+- Streamlined application performance through efficient API handling and dynamic UI state updates.
+
+---
+
+## 🎓 Education
+
+**Diploma in Computer Technology**  
+Naogaon Polytechnic Institute  
+`2022 – Present`
+
+---
+
+## 🤝 Soft Skills
+
+- Analytical Problem-Solving
+- Team Collaboration
+- Technical Communication
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mizanurrahmandev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurrahmandev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+  <br/>
+
+  <img width="75%" src="https://streak-stats.demolab.com?user=mizanurrahmandev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📫 Contact Me
+
+<div align="center">
+
   <a href="mailto:mizanshaheb644@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://wa.me/8801308566305">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+
+  <a href="https://github.com/mizanurrahmandev">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1324,50:123B70,100:12CFC7&height=120&section=footer" alt="Footer Banner" />
-</p><p align="center">
-  <b>💙 Building reliable applications, one thoughtful feature at a time.</b>
-  <br />
-  ⭐ Thanks for visiting my profile!
-</p>
+
+</div>
+
+---
+
+<div align="center">
+
+  <h3>💙 Thank You for Visiting My Profile!</h3>
+
+  <p>Passionate about building reliable mobile applications and continuously improving my development skills.</p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1976D2,50:123B70,100:092854&height=110&section=footer" width="100%" />
+
+</div>
