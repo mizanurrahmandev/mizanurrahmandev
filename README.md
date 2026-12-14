@@ -1,27 +1,23 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A33,50:123B70,100:168AAD&height=220&section=header&text=Mizanur%20Rahman&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20Developer&descSize=20&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A33,50:123B70,100:1976D2&height=200&section=header&text=MIZANUR%20RAHMAN&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer&descSize=20&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=39C5F0&center=true&vCenter=true&width=600&lines=Flutter+Developer;Cross-Platform+Mobile+App+Development;Dart+%7C+Flutter+%7C+Firebase;Clean+Architecture+%7C+MVVM" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BFFA&center=true&vCenter=true&width=550&lines=Flutter+Developer;Cross-Platform+Mobile+Applications;Flutter+%7C+Dart+%7C+Firebase" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/mizanurrahmandev">
-<img src="https://komarev.com/ghpvc/?username=mizanurrahmandev&style=for-the-badge&color=123B70&label=PROFILE+VIEWS"/>
+<a href="./Mizanur_Rahman_CV.pdf">
+  <img src="https://img.shields.io/badge/📄_DOWNLOAD-MY_CV-123B70?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
 </a>
-<a href="https://github.com/mizanurrahmandev?tab=followers">
-<img src="https://img.shields.io/github/followers/mizanurrahmandev?style=for-the-badge&color=1976D2&label=FOLLOWERS"/>
+
+<a href="mailto:mizanshaheb644@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-ME-1976D2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<a href="mailto:mizanshaheb644@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/mizanurrahmandev">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=mizanurrahmandev&style=for-the-badge&color=123B70&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -29,47 +25,60 @@
 
 ## 👋 About Me
 
-I'm a **Flutter Developer** focused on developing cross-platform mobile applications using Flutter and Dart.
+I'm **Mizanur Rahman**, a Flutter Developer based in Dhaka, Bangladesh.
 
-I work with responsive UI development, state management, RESTful API integration, Firebase, and local databases. I also apply software architecture principles such as Clean Architecture, MVVM, and MVC to build maintainable applications.
+I develop cross-platform mobile applications using Flutter and Dart. My work focuses on responsive user interfaces, state management, API integration, Firebase, and local databases.
 
-- 📍 Based in Dhaka, Bangladesh
-- 📱 Focused on Flutter & Dart development
-- 🏗️ Interested in scalable application architecture
-- 🔧 Experienced with BLoC, Provider, and GetX
-- 💡 Passionate about solving technical challenges
+I'm familiar with Clean Architecture, MVVM, and scalable application development practices, with an emphasis on maintainable code and reliable mobile application experiences.
 
 ---
 
-## 🧰 Tech Stack
+## ⚡ Technical Expertise
 
 <div align="center">
 
-### Languages & Frameworks
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=dart,java,flutter" />
+<img src="https://skillicons.dev/icons?i=dart,java" />
 
-### Backend & Database
+**Framework**
 
-<img src="https://skillicons.dev/icons?i=firebase,sqlite" />
+<img src="https://skillicons.dev/icons?i=flutter" />
 
-### Development Tools
+**State Management**
 
-<img src="https://skillicons.dev/icons?i=androidstudio,vscode,postman,git,github" />
+![BLoC](https://img.shields.io/badge/BLoC-123B70?style=for-the-badge)
+![Provider](https://img.shields.io/badge/Provider-1976D2?style=for-the-badge)
+![GetX](https://img.shields.io/badge/GetX-14BBA6?style=for-the-badge)
 
-<br/>
+**Architecture**
 
-![BLoC](https://img.shields.io/badge/BLoC-123B70?style=flat-square)
-![Provider](https://img.shields.io/badge/Provider-1976D2?style=flat-square)
-![GetX](https://img.shields.io/badge/GetX-14BBA6?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-123B70?style=flat-square)
-![MVVM](https://img.shields.io/badge/MVVM-1976D2?style=flat-square)
-![MVC](https://img.shields.io/badge/MVC-14BBA6?style=flat-square)
-![Hive](https://img.shields.io/badge/Hive-FFB300?style=flat-square)
-![SharedPreferences](https://img.shields.io/badge/SharedPreferences-123B70?style=flat-square)
-![REST API](https://img.shields.io/badge/RESTful_APIs-1976D2?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-123B70?style=for-the-badge)
+![MVVM](https://img.shields.io/badge/MVVM-1976D2?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-14BBA6?style=for-the-badge)
+
+**Backend & Integrations**
+
+<img src="https://skillicons.dev/icons?i=firebase" />
+
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-123B70?style=flat-square)
+![Firebase Authentication](https://img.shields.io/badge/Firebase_Authentication-FFCA28?style=flat-square)
+![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square)
+![FCM](https://img.shields.io/badge/Firebase_Cloud_Messaging-FFCA28?style=flat-square)
 ![SSLCommerz](https://img.shields.io/badge/SSLCommerz-123B70?style=flat-square)
 ![Google Maps API](https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square)
+![Push Notifications](https://img.shields.io/badge/Push_Notifications-1976D2?style=flat-square)
+
+**Local Storage & Databases**
+
+<img src="https://skillicons.dev/icons?i=sqlite" />
+
+![Hive](https://img.shields.io/badge/Hive-FFB300?style=flat-square)
+![SharedPreferences](https://img.shields.io/badge/SharedPreferences-123B70?style=flat-square)
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=androidstudio,vscode,postman,git,github" />
 
 </div>
 
@@ -80,15 +89,11 @@ I work with responsive UI development, state management, RESTful API integration
 ### 🚌 JatraNova
 **Bus Ticket Booking Application**
 
-A passenger-focused bus ticket booking application developed with Flutter and Dart.
+A passenger-focused bus ticket booking application.
 
-**Technologies**
+<sub>Flutter · Dart · BLoC · Clean Architecture · GoRouter · GetIt · SQLite</sub>
 
-`Flutter` `Dart` `BLoC` `Clean Architecture` `GoRouter` `GetIt` `SQLite`
-
-**Key Highlights**
 - Feature-first Clean Architecture.
-- BLoC state management.
 - Dynamic JSON-driven bus seat layouts.
 - Passenger management and seat selection.
 - Demo payments and e-ticket generation.
@@ -99,18 +104,14 @@ A passenger-focused bus ticket booking application developed with Flutter and Da
 ### 🤝 ProLink
 **Professional Networking App**
 
-A professional networking application developed using Flutter and Firebase with a scalable MVVM architecture.
+A professional networking application built with Flutter and Firebase.
 
-**Technologies**
+<sub>Flutter · Dart · Firebase · GetX · MVVM</sub>
 
-`Flutter` `Dart` `Firebase` `GetX` `MVVM`
-
-**Key Highlights**
 - User authentication and profile management.
 - Posts and professional networking.
 - Job listings and messaging features.
-- Firebase Authentication.
-- Cloud Firestore and Firebase Storage.
+- Firebase Authentication, Cloud Firestore, and Firebase Storage.
 - GetX state management and navigation.
 
 ---
@@ -118,51 +119,47 @@ A professional networking application developed using Flutter and Firebase with 
 ### 🛒 E-Commerce Platform
 **E-Commerce Mobile Application**
 
-A feature-rich e-commerce application focused on scalable architecture and secure payment integration.
+A feature-rich e-commerce application with payment integration.
 
-**Technologies**
+<sub>Flutter · Dart · SSLCommerz · RESTful APIs</sub>
 
-`Flutter` `Dart` `SSLCommerz` `RESTful APIs`
-
-**Key Highlights**
 - Dynamic product management modules.
 - Real-time user interactions.
 - SSLCommerz payment gateway integration.
 - User authentication.
-- Responsive cross-platform UI.
+- Cross-platform responsive UI.
 
 ---
 
 ### ✅ Task Management System
 **Productivity Application**
 
-A productivity tool with real-time data synchronization through RESTful API services.
+A task management application with RESTful API integration.
 
-**Technologies**
+<sub>Flutter · Dart · RESTful APIs</sub>
 
-`Flutter` `Dart` `RESTful APIs`
-
-**Key Highlights**
-- Task lifecycle management.
+- Task lifecycle tracking.
 - New, In Progress, Completed, and Canceled statuses.
-- API integration.
+- Real-time data synchronization.
 - Dynamic UI state updates.
-- Application performance optimization.
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-**Flutter Development Intern — Codeware Ltd.**
+**Flutter Development Intern**
 
+Codeware Ltd.  
 `September 2026 – December 2026`
 
-**App Development Trainee — Ostad Platform (Remote)**
+**App Development Trainee**
 
+Ostad Platform | Remote  
 `September 2024 – August 2025`
 
-**Junior Developer – Academic Projects — Naogaon Polytechnic Institute**
+**Junior Developer – Academic Projects**
 
+Naogaon Polytechnic Institute | Naogaon, Bangladesh  
 `2022 – Present`
 
 ---
@@ -176,26 +173,21 @@ Naogaon Polytechnic Institute
 
 ---
 
-## 🧠 Core Competencies
+## 🤝 Soft Skills
 
 - Analytical Problem-Solving
 - Team Collaboration
 - Technical Communication
-- Responsive UI Development
-- Object-Oriented Programming
-- Debugging
-- Performance Optimization
-- Reusable Components
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mizanurrahmandev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mizanurrahmandev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurrahmandev&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurrahmandev&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
@@ -205,23 +197,27 @@ Naogaon Polytechnic Institute
 
 ---
 
-## 📬 Let's Connect
+## 📬 Contact
 
 <div align="center">
 
+**MIZANUR RAHMAN**
+
+📍 Dhaka, Bangladesh
+
+📱 +8801308566305
+
+📧 [mizanshaheb644@gmail.com](mailto:mizanshaheb644@gmail.com)
+
+<br/>
+
 <a href="mailto:mizanshaheb644@gmail.com">
-<img src="https://img.shields.io/badge/Email-mizanshaheb644%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/mizanurrahmandev">
-<img src="https://img.shields.io/badge/GitHub-mizanurrahmandev-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-**Location:** Dhaka, Bangladesh
-
-**Mobile:** +8801308566305
 
 </div>
 
@@ -229,8 +225,8 @@ Naogaon Polytechnic Institute
 
 <div align="center">
 
-### Building Mobile Experiences with Flutter
+**Thank You for Visiting My Portfolio!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168AAD,50:123B70,100:071A33&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1976D2,50:123B70,100:071A33&height=110&section=footer" />
 
 </div>
