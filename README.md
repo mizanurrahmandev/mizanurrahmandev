@@ -1,215 +1,210 @@
 
-<!-- ================= ANIMATED HEADER ================= -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092854,50:123B70,100:14BBA6&height=220&section=header&text=Mizanur%20Rahman&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Mobile%20Application%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Profile Header" />
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092854,50:123B70,100:1976D2&height=190&section=header&text=MIZANUR%20RAHMAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer&descSize=19&descAlignY=58&animation=fadeIn" width="100%" />
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=14BBA6&center=true&vCenter=true&width=650&lines=Flutter+%26+Dart+Developer;Building+Modern+Mobile+Applications;Clean+Architecture+Enthusiast;Turning+Ideas+Into+Applications" alt="Typing Animation" />
-</h3>
+  <h3>Flutter Developer | Mobile Application Development</h3>
 
-<p align="center">
-  <a href="https://github.com/mizanurrahmandev">
-    <img src="https://komarev.com/ghpvc/?username=mizanurrahmandev&label=PROFILE+VIEWS&color=123B70&style=for-the-badge" alt="Profile Views" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=1976D2&center=true&vCenter=true&width=550&lines=Building+Cross-Platform+Mobile+Apps;Flutter+%26+Dart+Developer;Clean+Architecture+%7C+MVVM;Always+Learning+and+Improving" alt="Typing SVG" />
+
+  <br/>
+
+  <img src="https://komarev.com/ghpvc/?username=mizanurrahmandev&label=PROFILE%20VIEWS&color=123B70&style=for-the-badge" alt="Profile Views" />
+
   <a href="https://github.com/mizanurrahmandev?tab=followers">
-    <img src="https://img.shields.io/github/followers/mizanurrahmandev?label=FOLLOWERS&style=for-the-badge&color=1976D2" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/mizanurrahmandev?label=Followers&style=for-the-badge&color=1976D2" alt="GitHub Followers"/>
   </a>
-</p>
 
-<p align="center">
-  <a href="https://mizanurrahman-dev.lovable.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-14BBA6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:mizanshaheb644@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-Email%20Me-123B70?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />
-  </a>
-</p>
+</div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## 👨‍💻 Professional Summary
 
-## 👨‍💻 About Me
+Flutter Developer with hands-on experience in developing cross-platform mobile applications using **Flutter and Dart**. Skilled in building responsive user interfaces, implementing state management solutions, integrating RESTful APIs, and working with Firebase and local databases.
 
-<img align="right" alt="Coding Animation" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-I'm **Mizanur Rahman**, a Flutter Developer passionate about building modern, responsive, and maintainable mobile applications.
-
-I enjoy transforming ideas into practical applications while focusing on clean code, application architecture, and user experience.
-
-- 📱 Primary Focus: Flutter & Dart
-- 🏗️ Architecture: Clean Architecture & MVVM
-- ⚡ State Management: BLoC, GetX & Provider
-- 💾 Database: SQLite, Firebase & Hive
-- 🔌 Integration: REST APIs
-- 🧰 Tools: Android Studio, VS Code & Postman
-- 🎓 Diploma in Computer Technology
-- 📍 Bangladesh
-
-<br clear="right"/>
+Familiar with **Clean Architecture, MVVM, and scalable application development practices**. Passionate about writing maintainable code, solving technical challenges, and delivering reliable mobile application experiences.
 
 ---
 
-<!-- ================= TECHNOLOGY STACK ================= -->
-
-## 🛠️ Technology Stack
-
-### Mobile Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter Dart" />
-</p>
+## 🛠️ Technical Skills
 
 ### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dart,java&theme=dark" alt="Programming Languages" />
-</p>
-
-### State Management
-
-<p align="left">
-  <img src="https://img.shields.io/badge/BLoC-0052CC?style=for-the-badge&logo=flutter&logoColor=white" alt="BLoC" />
-  <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white" alt="GetX" />
-  <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=flutter&logoColor=white" alt="Provider" />
-</p>
-
-### Backend & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase,sqlite&theme=dark" alt="Firebase SQLite" />
-  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" alt="Hive" />
-</p>
-
-### Tools & Development Environment
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&theme=dark" alt="Development Tools" />
-</p>
-
-### Architecture & Engineering
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Clean_Architecture-0D9488?style=for-the-badge" alt="Clean Architecture" />
-  <img src="https://img.shields.io/badge/MVVM-2563EB?style=for-the-badge" alt="MVVM" />
-  <img src="https://img.shields.io/badge/OOP-475569?style=for-the-badge" alt="OOP" />
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API" />
-</p>
-
----
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-### 🚌 JatraNova — Bus Ticket Booking Application
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-Mobile%20Application-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Architecture-Clean%20Architecture-0D9488?style=flat-square" alt="Architecture" />
-  <img src="https://img.shields.io/badge/State-BLoC-0052CC?style=flat-square" alt="BLoC" />
-</p>
-
-A passenger-focused bus ticket booking application built with Flutter and Dart.
-
-**Engineering Highlights**
-
-- Feature-first Clean Architecture.
-- BLoC State Management.
-- Dynamic JSON-driven Bus Seat Layout Engine.
-- SQLite Local Database.
-- Passenger & Booking Management.
-- Seat Selection and Temporary Seat Holds.
-- Demo Payment Workflow.
-- E-Ticket with QR Code.
-
-<p align="center">
-  <a href="https://github.com/mizanurrahmandev?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-123B70?style=for-the-badge&logo=github&logoColor=white" alt="JatraNova" />
-  </a>
-</p>
-
----
-
-### 🤝 ProLink — Professional Networking App
-
-A Flutter application project focused on professional networking and user interaction.
-
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://skillicons.dev/icons?i=dart,java" />
 </p>
 
+### Frameworks & State Management
 <p>
-  <a href="https://github.com/mizanurrahmandev/ProLink-App">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="ProLink Repository" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=flutter" />
+  <img src="https://img.shields.io/badge/BLoC-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Provider-1976D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GetX-14BBA6?style=for-the-badge" />
+</p>
+
+### Architecture
+<p>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MVVM-1976D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MVC-14BBA6?style=for-the-badge" />
+</p>
+
+### Backend & API Integration
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase" />
+  <img src="https://img.shields.io/badge/RESTful%20APIs-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud%20Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Firebase%20Authentication-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+</p>
+
+### Third-Party Integrations
+<p>
+  <img src="https://img.shields.io/badge/SSLCommerz-123B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google%20Maps%20API-1976D2?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Push%20Notifications-14BBA6?style=for-the-badge" />
+</p>
+
+### Local Storage & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite" />
+  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SharedPreferences-123B70?style=for-the-badge" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,vscode,postman,git,github" />
+</p>
+
+### Core Competencies
+<p>
+  <img src="https://img.shields.io/badge/Responsive%20UI%20Development-123B70?style=flat-square" />
+  <img src="https://img.shields.io/badge/OOP-1976D2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Debugging-14BBA6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Performance%20Optimization-123B70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reusable%20Components-1976D2?style=flat-square" />
 </p>
 
 ---
 
-### 🛒 E-Commerce Application
+## 💼 Professional Experience
 
-A Flutter-based e-commerce application project.
+### Flutter Development Intern
+**Codeware Ltd.**  
+`September 2026 – December 2026`
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-</p>
+- Developed cross-platform mobile application components using Flutter and Dart.
+- Implemented responsive user interfaces and reusable UI components.
+- Practiced state management techniques and application architecture principles.
+- Performed debugging and troubleshooting to improve application stability and code quality.
+- Collaborated with the development team and gained practical exposure to professional software development workflows.
 
-<p>
-  <a href="https://github.com/mizanurrahmandev/E-commerce">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="E-Commerce Repository" />
-  </a>
-</p>
+### App Development Trainee
+**Ostad Platform | Remote**  
+`September 2024 – August 2025`
 
----
-
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mizanurrahmandev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurrahmandev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=mizanurrahmandev&theme=tokyonight&hide_border=true&ring=14BBA6&fire=14BBA6&currStreakLabel=14BBA6" alt="GitHub Streak" />
-</p>
+- Completed a project-based app development training program focused on Flutter and Dart.
+- Applied Clean Architecture and SOLID principles while developing mobile application projects.
+- Practiced API integration, state management, and modular application development.
+- Strengthened problem-solving skills through practical assignments and project development.
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## 🚀 Technical Projects
 
-## 🤝 Let's Connect
+### 1. JatraNova – Bus Ticket Booking Application
 
-<p align="center">
-  <a href="https://github.com/mizanurrahmandev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/mizanurrahman-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/mizanurrahman.dev/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/mizanurrahman.dev">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
+**Technologies:** Flutter, Dart, BLoC, Clean Architecture, GoRouter, GetIt, SQLite.
+
+- Developing a passenger-focused bus ticket booking application using Flutter and Dart.
+- Implemented feature-first Clean Architecture with BLoC state management.
+- Designed local database management using SQLite (Sqflite).
+- Developed dynamic JSON-driven bus seat layouts and booking workflows.
+- Implemented passenger management, seat selection, demo payments, and e-ticket generation.
+
+### 2. ProLink – Professional Networking App
+
+**Technologies:** Flutter, Dart, Firebase, GetX, MVVM.
+
+- Developed a professional networking application using Flutter and Firebase with a scalable MVVM architecture.
+- Implemented user authentication, profile management, posts, networking, job listings, and messaging features.
+- Integrated Firebase Authentication, Cloud Firestore, and Firebase Storage for backend services and data management.
+- Used GetX for state management and navigation, focusing on reusable components, responsive UI, and maintainable code.
+
+### 3. E-Commerce Platform
+
+**Technologies:** Flutter, Dart, SSLCommerz, RESTful APIs.
+
+- Developed a feature-rich e-commerce application focusing on scalable architecture and secure payment integration.
+- Engineered dynamic product management modules and optimized state handling for real-time user interactions.
+- Implemented secure payment gateway integration (SSLCommerz) and user authentication to ensure data integrity.
+- Focused on high-fidelity UI rendering and cross-platform responsiveness for an enhanced user experience.
+
+### 4. Task Management System
+
+**Technologies:** Flutter, Dart, RESTful APIs.
+
+- Built a comprehensive productivity tool with real-time data synchronization via RESTful API services.
+- Designed an intuitive task lifecycle tracking system (New, In Progress, Completed, Canceled) to enhance user productivity.
+- Streamlined application performance through efficient API handling and dynamic UI state updates.
+
+---
+
+## 🎓 Education
+
+**Diploma in Computer Technology**  
+Naogaon Polytechnic Institute  
+`2022 – Present`
+
+---
+
+## 🤝 Soft Skills
+
+- Analytical Problem-Solving
+- Team Collaboration
+- Technical Communication
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mizanurrahmandev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizanurrahmandev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+  <br/>
+
+  <img width="75%" src="https://streak-stats.demolab.com?user=mizanurrahmandev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📫 Contact Me
+
+<div align="center">
+
   <a href="mailto:mizanshaheb644@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
 
-<p align="center">
-  <i>Building with purpose. Learning with consistency. Improving with every project.</i>
-</p>
+  <a href="https://github.com/mizanurrahmandev">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-<!-- ================= FOOTER ================= -->
+</div>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14BBA6,50:123B70,100:092854&height=110&section=footer" width="100%" alt="Footer" />
-</p>
+---
+
+<div align="center">
+
+  <h3>💙 Thank You for Visiting My Profile!</h3>
+
+  <p>Passionate about building reliable mobile applications and continuously improving my development skills.</p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1976D2,50:123B70,100:092854&height=110&section=footer" width="100%" />
+
+</div>
